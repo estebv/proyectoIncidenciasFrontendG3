@@ -1,0 +1,18 @@
+{
+  "incidencias": [
+    {
+      "id": "1",
+      "titulo": "Error en login",
+      "descripcion": "El formulario no valida correctamente el rol ingresado.",
+      "estado": "Pendiente",
+      "prioridad": "Alta"
+    },
+    {
+      "id": "2",
+      "titulo": "Reporte de carga lenta",
+      "descripcion": "La vista de incidencias tarda más de 4 segundos en cargar.",
+      "estado": "En Progreso",
+      "prioridad": "Media"
+    }
+  ]
+}
